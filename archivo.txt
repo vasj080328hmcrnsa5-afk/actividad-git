@@ -1,4 +1,1 @@
-ECHO est  activado.
-"Cambio 1" 
-"Cambio 2" 
-"Cambio 2" 
+Linea original de codigo 
